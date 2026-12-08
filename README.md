@@ -111,5 +111,5 @@ Python · pandas · DuckDB · dbt · SQL · Qlik Sense · Dimensional modeling �
 
 ---
 
-**Thiago Vinicius** — Data & BI Analyst
+**Thiago Vinicius** — Analytics Engineer · Data & BI
 [LinkedIn](https://www.linkedin.com/in/thiagovinicius1)
